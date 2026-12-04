@@ -1,0 +1,39 @@
+# Datos e imágenes
+data/
+datos_entrenamiento/
+
+# Resultados
+resultados/
+
+# Archivos comprimidos
+*.zip
+*.tar
+*.gz
+
+# Modelos
+*.pth
+*.pt
+*.h5
+*.keras
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Información sensible
+.env
+.env.*
+
+# Archivos de datos tabulares
+*.csv
+*.dcm
+*.dicom
+
